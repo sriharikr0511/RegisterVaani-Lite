@@ -1,4 +1,4 @@
-# RegisterVaani Lite
+# RegisterVaani Lite 1.0
 
 **A Voice-to-Form AI Assistant for Community Field Workers**
 
